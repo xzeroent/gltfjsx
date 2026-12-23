@@ -3,7 +3,7 @@
   "version": "6.5.0",
   "description": "GLTF to JSX converter",
   "scripts": {
-    "build": "node initiate && rollup -c",
+    "build": "node init && node initiate && rollup -c",
     "test": "node src/test"
   },
   "type": "module",
